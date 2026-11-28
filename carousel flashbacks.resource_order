@@ -1,8 +1,15 @@
 {
   "FolderOrderSettings":[],
   "ResourceOrderSettings":[
+    {"name":"obj_bonus_points","order":6,"path":"objects/obj_bonus_points/obj_bonus_points.yy",},
+    {"name":"obj_child","order":10,"path":"objects/obj_child/obj_child.yy",},
     {"name":"obj_PlayerPointer","order":1,"path":"objects/obj_PlayerPointer/obj_PlayerPointer.yy",},
+    {"name":"obj_points_creator","order":8,"path":"objects/obj_points_creator/obj_points_creator.yy",},
+    {"name":"obj_score_counter","order":5,"path":"objects/obj_score_counter/obj_score_counter.yy",},
     {"name":"scr_PlayerInputs","order":3,"path":"scripts/scr_PlayerInputs/scr_PlayerInputs.yy",},
     {"name":"CameraPointer_spr","order":2,"path":"sprites/CameraPointer_spr/CameraPointer_spr.yy",},
+    {"name":"placeholder_spr","order":4,"path":"sprites/placeholder_spr/placeholder_spr.yy",},
+    {"name":"spr_child","order":9,"path":"sprites/spr_child/spr_child.yy",},
+    {"name":"spr_placeholder_points","order":7,"path":"sprites/spr_placeholder_points/spr_placeholder_points.yy",},
   ],
 }

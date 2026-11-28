@@ -28,3 +28,16 @@ x += hspd;
 y += vspd;
 
 show_debug_message("spd: " + string(spd) + " | hspd: " + string(hspd) + " | vspd: " + string(vspd));
+
+// Function for scoreboard. If touching score object it lets you take a picture
+// Funcion de puntaje. Si toca el objeto de puntos permite tomar foto
+if photoKey && place_meeting(x, y, obj_bonus_points)
+{
+	//Calculates how many points to add when touching and pressing photoKey
+	//Calcula cuantos puntos hay que agregar al tocar photoKey
+	var _pointsEarned = instance_place(x, y, obj_bonus_points);
+	if (_pointsEarned != noone)
+	{
+		points += _pointsEarned.pointsValue;
+	}
+}
