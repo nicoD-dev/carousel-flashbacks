@@ -29,15 +29,41 @@ y += vspd;
 
 show_debug_message("spd: " + string(spd) + " | hspd: " + string(hspd) + " | vspd: " + string(vspd));
 
-// Function for scoreboard. If touching score object it lets you take a picture
-// Funcion de puntaje. Si toca el objeto de puntos permite tomar foto
-if photoKey && place_meeting(x, y, obj_bonus_points)
+
+
+
+// -------- Photo function ----------
+
+// Score calculation when pressing photoKey
+// Calcula puntaje al presionar photoKey
+if photoKey
 {
-	//Calculates how many points to add when touching and pressing photoKey
-	//Calcula cuantos puntos hay que agregar al tocar photoKey
-	var _pointsEarned = instance_place(x, y, obj_bonus_points);
-	if (_pointsEarned != noone)
+	// Sets a count of total objects on a picture and the points earned from that
+	// Crea una cuenta del total de objetos en la foto y los puntos que dan
+	var _count = 0;
+	var _pointsEarned = 0;
+	
+	// Checks interaction with every active instance of obj_bonus_points (and it's children)
+	// Chequea interaccion con todas las instancias de obj_bonus_points (y sus hijos)
+	with (obj_bonus_points)
 	{
-		points += _pointsEarned.pointsValue;
+		// This code is affecting obj_bonus_points, so "other" is the player object
+		// Este codigo afecta a obj_bonus_points, por lo que "other" es el jugador
+		if (place_meeting(x, y, other))
+		{
+			
+			_pointsEarned += pointsValue; // Adds earned points per photo to a total | Agrega los puntos por foto a un total
+			_count ++; // +1 object to count | +1 objeto al contador
+		}
 	}
+	// If there's multiple objects on a photo, it sets a multiplier
+	// Si hay varios objetos en una foto, agrega un multiplicador
+	if _count > 1
+	{
+		var _multiplier = 1.2;
+		_pointsEarned *= _multiplier;
+	}
+	// Adds the points | Agrega los puntos
+		points += _pointsEarned;
+
 }
