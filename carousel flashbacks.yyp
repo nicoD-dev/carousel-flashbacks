@@ -20,6 +20,7 @@
   "name":"carousel flashbacks",
   "resources":[
     {"id":{"name":"obj_bonus_points","path":"objects/obj_bonus_points/obj_bonus_points.yy",},},
+    {"id":{"name":"obj_carousel","path":"objects/obj_carousel/obj_carousel.yy",},},
     {"id":{"name":"obj_child","path":"objects/obj_child/obj_child.yy",},},
     {"id":{"name":"obj_PlayerPointer","path":"objects/obj_PlayerPointer/obj_PlayerPointer.yy",},},
     {"id":{"name":"obj_points_5","path":"objects/obj_points_5/obj_points_5.yy",},},
@@ -30,7 +31,9 @@
     {"id":{"name":"scr_PlayerInputs","path":"scripts/scr_PlayerInputs/scr_PlayerInputs.yy",},},
     {"id":{"name":"CameraPointer_spr","path":"sprites/CameraPointer_spr/CameraPointer_spr.yy",},},
     {"id":{"name":"placeholder_spr","path":"sprites/placeholder_spr/placeholder_spr.yy",},},
+    {"id":{"name":"spr_carousel","path":"sprites/spr_carousel/spr_carousel.yy",},},
     {"id":{"name":"spr_child","path":"sprites/spr_child/spr_child.yy",},},
+    {"id":{"name":"spr_patriota","path":"sprites/spr_patriota/spr_patriota.yy",},},
     {"id":{"name":"spr_placeholder_points","path":"sprites/spr_placeholder_points/spr_placeholder_points.yy",},},
   ],
   "resourceType":"GMProject",

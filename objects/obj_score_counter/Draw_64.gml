@@ -1,3 +1,10 @@
+/// @DnDAction : YoYo Games.Common.Execute_Code
+/// @DnDVersion : 1
+/// @DnDHash : 687B002B
+/// @DnDArgument : "code" "/// @description Execute Code$(13_10)display_set_gui_size(900, 500);"
+/// @description Execute Code
+display_set_gui_size(900, 500);
+
 /// @DnDAction : YoYo Games.Drawing.Set_Color
 /// @DnDVersion : 1
 /// @DnDHash : 4FA9F73C
