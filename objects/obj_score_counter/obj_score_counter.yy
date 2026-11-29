@@ -8,8 +8,8 @@
   "name":"obj_score_counter",
   "overriddenProperties":[],
   "parent":{
-    "name":"carousel flashbacks",
-    "path":"carousel flashbacks.yyp",
+    "name":"Player",
+    "path":"folders/Player.yy",
   },
   "parentObjectId":null,
   "persistent":false,

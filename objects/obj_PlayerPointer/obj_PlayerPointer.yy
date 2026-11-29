@@ -9,8 +9,8 @@
   "name":"obj_PlayerPointer",
   "overriddenProperties":[],
   "parent":{
-    "name":"carousel flashbacks",
-    "path":"carousel flashbacks.yyp",
+    "name":"Player",
+    "path":"folders/Player.yy",
   },
   "parentObjectId":null,
   "persistent":false,

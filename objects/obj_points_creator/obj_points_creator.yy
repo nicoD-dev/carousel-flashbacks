@@ -8,8 +8,8 @@
   "name":"obj_points_creator",
   "overriddenProperties":[],
   "parent":{
-    "name":"carousel flashbacks",
-    "path":"carousel flashbacks.yyp",
+    "name":"Points objects",
+    "path":"folders/Points objects.yy",
   },
   "parentObjectId":null,
   "persistent":false,

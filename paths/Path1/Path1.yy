@@ -5,8 +5,8 @@
   "kind":1,
   "name":"Path1",
   "parent":{
-    "name":"carousel flashbacks",
-    "path":"carousel flashbacks.yyp",
+    "name":"Paths",
+    "path":"folders/Paths.yy",
   },
   "points":[
     {"speed":100.0,"x":518.1747,"y":57.60845,},

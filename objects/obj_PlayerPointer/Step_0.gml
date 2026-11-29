@@ -27,7 +27,9 @@ if (upKey xor downKey or leftKey xor rightKey)
 x += hspd;
 y += vspd;
 
-show_debug_message("spd: " + string(spd) + " | hspd: " + string(hspd) + " | vspd: " + string(vspd));
+
+// Debug message to test speed | Mensaje debug para testear velocidad
+//show_debug_message("spd: " + string(spd) + " | hspd: " + string(hspd) + " | vspd: " + string(vspd));
 
 
 
@@ -45,7 +47,7 @@ if photoKey
 	
 	// Checks interaction with every active instance of obj_bonus_points (and it's children)
 	// Chequea interaccion con todas las instancias de obj_bonus_points (y sus hijos)
-	with (obj_bonus_points)
+	with (obj_points_parent)
 	{
 		// This code is affecting obj_bonus_points, so "other" is the player object
 		// Este codigo afecta a obj_bonus_points, por lo que "other" es el jugador
@@ -64,6 +66,6 @@ if photoKey
 		_pointsEarned *= _multiplier;
 	}
 	// Adds the points | Agrega los puntos
-		points += _pointsEarned;
+		points += round(_pointsEarned);
 
 }

@@ -8,12 +8,12 @@
   "name":"obj_child",
   "overriddenProperties":[],
   "parent":{
-    "name":"carousel flashbacks",
-    "path":"carousel flashbacks.yyp",
+    "name":"Points objects",
+    "path":"folders/Points objects.yy",
   },
   "parentObjectId":{
-    "name":"obj_bonus_points",
-    "path":"objects/obj_bonus_points/obj_bonus_points.yy",
+    "name":"obj_points_parent",
+    "path":"objects/obj_points_parent/obj_points_parent.yy",
   },
   "persistent":false,
   "physicsAngularDamping":0.1,
