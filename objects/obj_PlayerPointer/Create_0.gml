@@ -10,8 +10,11 @@ hspd = 0;
 vspd = 0;
 
 // Scales player object up
-image_xscale = 5;
-image_yscale = 5;
+image_xscale = 2;
+image_yscale = 2;
 
 // Score
 points = 0;
+
+// Calls the list of spawner children once when starting the game
+global.spawnable_point_objs = object_get_children(obj_points_parent, obj_child)

@@ -10,8 +10,8 @@
   },
   "defaultScriptType":0,
   "Folders":[
-    {"$GMFolder":"","%Name":"Player","folderPath":"folders/Player.yy","name":"Player","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Paths","folderPath":"folders/Paths.yy","name":"Paths","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"Player","folderPath":"folders/Player.yy","name":"Player","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Points objects","folderPath":"folders/Points objects.yy","name":"Points objects","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"sprites","folderPath":"folders/sprites.yy","name":"sprites","resourceType":"GMFolder","resourceVersion":"2.0",},
   ],
@@ -26,6 +26,7 @@
   "resources":[
     {"id":{"name":"obj_child","path":"objects/obj_child/obj_child.yy",},},
     {"id":{"name":"obj_dog","path":"objects/obj_dog/obj_dog.yy",},},
+    {"id":{"name":"obj_patriota","path":"objects/obj_patriota/obj_patriota.yy",},},
     {"id":{"name":"obj_PlayerPointer","path":"objects/obj_PlayerPointer/obj_PlayerPointer.yy",},},
     {"id":{"name":"obj_points_creator","path":"objects/obj_points_creator/obj_points_creator.yy",},},
     {"id":{"name":"obj_points_parent","path":"objects/obj_points_parent/obj_points_parent.yy",},},
@@ -34,6 +35,7 @@
     {"id":{"name":"Path_dog","path":"paths/Path_dog/Path_dog.yy",},},
     {"id":{"name":"Path1","path":"paths/Path1/Path1.yy",},},
     {"id":{"name":"TestRoom","path":"rooms/TestRoom/TestRoom.yy",},},
+    {"id":{"name":"object_get_children","path":"scripts/object_get_children/object_get_children.yy",},},
     {"id":{"name":"scr_PlayerInputs","path":"scripts/scr_PlayerInputs/scr_PlayerInputs.yy",},},
     {"id":{"name":"CameraPointer_spr","path":"sprites/CameraPointer_spr/CameraPointer_spr.yy",},},
     {"id":{"name":"placeholder_spr","path":"sprites/placeholder_spr/placeholder_spr.yy",},},
