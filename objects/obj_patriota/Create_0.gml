@@ -1,5 +1,6 @@
 // Inherit the parent event
 event_inherited();
+characterEnemy = false;
 
 pointsValue = 8;
 hspeed = -2;

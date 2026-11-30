@@ -1,3 +1,6 @@
+
+
+
 // ---------- Movement ----------
 //Uses script for key detection variables
 //Usa script con deteccion de teclas
@@ -44,6 +47,7 @@ if photoKey
 	// Crea una cuenta del total de objetos en la foto y los puntos que dan
 	var _count = 0;
 	var _pointsEarned = 0;
+	var _hasEnemy = false; // Checks if an "enemy" was on the photo | Chequea si hay un "enemigo" en la foto"
 	
 	// Checks interaction with every active instance of obj_bonus_points (and it's children)
 	// Chequea interaccion con todas las instancias de obj_bonus_points (y sus hijos)
@@ -53,19 +57,23 @@ if photoKey
 		// Este codigo afecta a obj_bonus_points, por lo que "other" es el jugador
 		if (place_meeting(x, y, other))
 		{
-			
 			_pointsEarned += pointsValue; // Adds earned points per photo to a total | Agrega los puntos por foto a un total
 			_count ++; // +1 object to count | +1 objeto al contador
+			
+			if characterEnemy == true
+			{
+				_hasEnemy = true;
+			}
 		}
 	}
 	// If there's multiple objects on a photo, it sets a multiplier
 	// Si hay varios objetos en una foto, agrega un multiplicador
-	if _count > 1
+	if _count > 1 && !_hasEnemy
 	{
-		var _multiplier = 1.2;
-		_pointsEarned *= _multiplier;
+			var _multiplier = 1.2;
+			_pointsEarned *= _multiplier;
+		
 	}
 	// Adds the points | Agrega los puntos
 		points += round(_pointsEarned);
-
 }
