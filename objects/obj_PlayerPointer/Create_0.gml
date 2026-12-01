@@ -1,5 +1,8 @@
 // Initial values
 
+// Randomizes seed so that no two sessions are the same | Randomiza seed para que no sean iguales las partidas
+randomise();
+
 // Test code to launch game on dev's desired monitor. Must comment out for full release !!!!!
 window_set_position(-1200, 00)
 

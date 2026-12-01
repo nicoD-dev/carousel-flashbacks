@@ -5,8 +5,8 @@
   "kind":1,
   "name":"Path_newspaper",
   "parent":{
-    "name":"carousel flashbacks",
-    "path":"carousel flashbacks.yyp",
+    "name":"Paths",
+    "path":"folders/Paths.yy",
   },
   "points":[
     {"speed":100.0,"x":562.0,"y":264.0,},

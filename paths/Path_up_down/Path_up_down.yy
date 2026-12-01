@@ -1,0 +1,18 @@
+{
+  "$GMPath":"",
+  "%Name":"Path_up_down",
+  "closed":false,
+  "kind":0,
+  "name":"Path_up_down",
+  "parent":{
+    "name":"Paths",
+    "path":"folders/Paths.yy",
+  },
+  "points":[
+    {"speed":100.0,"x":1000.0,"y":10.0,},
+    {"speed":100.0,"x":1000.0,"y":670.0,},
+  ],
+  "precision":4,
+  "resourceType":"GMPath",
+  "resourceVersion":"2.0",
+}

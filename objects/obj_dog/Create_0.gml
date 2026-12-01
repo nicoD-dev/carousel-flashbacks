@@ -5,11 +5,11 @@ image_index = 0;
 
 // Sets the dog as an enemy/obstacle | Pone al perro como un enemigo/obstaculo
 characterEnemy = true;
-image_xscale = 4;
-image_yscale = 4;
+image_xscale = 2;
+image_yscale = 2;
 pointsValue = -5;
-// Wait 1 second to activate the alarm (based on room speed) and start the path
-// Espera un segundo para activar la alarma (basada en la velocidad de room) e iniciar el path
+// Wait 1/2 second to activate the alarm (based on room speed) and start the path
+// Espera medio segundo para activar la alarma (basada en la velocidad de room) e iniciar el path
 alarm[0] = game_get_speed(gamespeed_fps) * 0.5;
 
 bark_count = 0;

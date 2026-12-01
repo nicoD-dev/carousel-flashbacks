@@ -22,4 +22,4 @@ if dog_rotate == true
 
 
 // Stops game from having infinite dogs loaded | Evita que el juego cargue infinitos perros
-if y == 100 {instance_destroy()}
+if y >= 1000 {instance_destroy()}
