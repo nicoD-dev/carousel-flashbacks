@@ -14,8 +14,8 @@
   "exportDir":"",
   "name":"snd_jump",
   "parent":{
-    "name":"carousel flashbacks",
-    "path":"carousel flashbacks.yyp",
+    "name":"Sounds",
+    "path":"folders/Sounds.yy",
   },
   "preload":false,
   "resourceType":"GMSound",

@@ -13,8 +13,8 @@
   "name":"obj_dog",
   "overriddenProperties":[],
   "parent":{
-    "name":"carousel flashbacks",
-    "path":"carousel flashbacks.yyp",
+    "name":"Points objects",
+    "path":"folders/Points objects.yy",
   },
   "parentObjectId":{
     "name":"obj_points_parent",
@@ -38,8 +38,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_dog",
-    "path":"sprites/spr_dog/spr_dog.yy",
+    "name":"spr_dog_placeholder",
+    "path":"sprites/spr_dog_placeholder/spr_dog_placeholder.yy",
   },
   "spriteMaskId":null,
   "visible":true,

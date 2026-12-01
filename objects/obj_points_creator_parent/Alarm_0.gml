@@ -2,7 +2,7 @@
 // Crea un objeto nuevo random de la lista cada vez que inicia la alarma
 instance_create_layer(
 	x + 0, y + 0,
-	"Instances_points",
+	"Instances_player",
 	global.spawnable_point_objs[irandom(array_length(global.spawnable_point_objs) - 1)]
 	);
 // Restarts alarm | Reinicia alarma

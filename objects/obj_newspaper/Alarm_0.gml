@@ -1,0 +1,1 @@
+path_start(Path_newspaper, 7, path_action_stop, false)

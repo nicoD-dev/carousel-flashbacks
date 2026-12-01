@@ -9,8 +9,8 @@
   "name":"obj_dog_spawner",
   "overriddenProperties":[],
   "parent":{
-    "name":"carousel flashbacks",
-    "path":"carousel flashbacks.yyp",
+    "name":"Spawners",
+    "path":"folders/Spawners.yy",
   },
   "parentObjectId":{
     "name":"obj_points_creator_parent",
@@ -34,9 +34,9 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_dog_placeholder",
-    "path":"sprites/spr_dog_placeholder/spr_dog_placeholder.yy",
+    "name":"spr_dog_spawner",
+    "path":"sprites/spr_dog_spawner/spr_dog_spawner.yy",
   },
   "spriteMaskId":null,
-  "visible":true,
+  "visible":false,
 }

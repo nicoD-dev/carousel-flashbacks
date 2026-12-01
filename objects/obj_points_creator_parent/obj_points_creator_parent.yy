@@ -9,8 +9,8 @@
   "name":"obj_points_creator_parent",
   "overriddenProperties":[],
   "parent":{
-    "name":"Points objects",
-    "path":"folders/Points objects.yy",
+    "name":"Spawners",
+    "path":"folders/Spawners.yy",
   },
   "parentObjectId":null,
   "persistent":false,
