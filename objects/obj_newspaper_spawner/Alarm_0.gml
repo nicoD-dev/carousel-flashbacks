@@ -6,4 +6,4 @@ instance_create_layer(
 	obj_newspaper
 	);
 // Restarts alarm | Reinicia alarma
-alarm[0] = game_get_speed(gamespeed_fps) * random_range(2, 7);
+alarm[0] = game_get_speed(gamespeed_fps) * random_range(3, 7);

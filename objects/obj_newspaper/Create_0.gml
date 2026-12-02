@@ -1,7 +1,7 @@
-pointsValue = -7;
+pointsValue = -20;
 characterEnemy = true;
-image_xscale = 3;
-image_yscale = 3;
+image_xscale = 2;
+image_yscale = 2;
 
 // Starts waiting for the paragraph to finish
 waitTime = game_get_speed(gamespeed_fps) * 1;

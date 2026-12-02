@@ -7,8 +7,8 @@
 sprite_flicker = 8;
 
 // Initial variables | Variables iniciales
-image_xscale = 2;
-image_yscale = 2;
+image_xscale = 1;
+image_yscale = 1;
 hspeed = -3
 
 
