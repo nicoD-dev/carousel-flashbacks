@@ -7,6 +7,13 @@ randomise();
 window_set_position(-1200, 00)
 
 
+// Camera cooldown variable | Variable de cooldown de camara
+CameraCooldown = 0;
+
+// Maximum and remaining uses of the camera | Usos maximos y restantes de la camara
+CamMaxUse = 50;
+CamUseLeft = 50;
+
 //speed, horizontal speed and vertical speed
 spd = 4;
 hspd = 0;

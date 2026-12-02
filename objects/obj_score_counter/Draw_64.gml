@@ -21,3 +21,21 @@ draw_set_alpha(l4FA9F73C_0 / $ff);
 /// @DnDArgument : "caption" ""Points: ""
 /// @DnDArgument : "var" "obj_PlayerPointer.points"
 draw_text(10, 10, string("Points: ") + string(obj_PlayerPointer.points));
+
+/// @DnDAction : YoYo Games.Drawing.Draw_Value
+/// @DnDVersion : 1
+/// @DnDHash : 681D490D
+/// @DnDArgument : "x" "10"
+/// @DnDArgument : "y" "25"
+/// @DnDArgument : "caption" ""Remaining photos: ""
+/// @DnDArgument : "var" "obj_PlayerPointer.CamUseLeft"
+draw_text(10, 25, string("Remaining photos: ") + string(obj_PlayerPointer.CamUseLeft));
+
+/// @DnDAction : YoYo Games.Drawing.Draw_Value
+/// @DnDVersion : 1
+/// @DnDHash : 695D8A8D
+/// @DnDArgument : "x" "10"
+/// @DnDArgument : "y" "40"
+/// @DnDArgument : "caption" ""Camera cooldown: ""
+/// @DnDArgument : "var" "obj_PlayerPointer.CameraCooldown"
+draw_text(10, 40, string("Camera cooldown: ") + string(obj_PlayerPointer.CameraCooldown));

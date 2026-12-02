@@ -50,6 +50,8 @@
     {"id":{"name":"object_get_children","path":"scripts/object_get_children/object_get_children.yy",},},
     {"id":{"name":"scr_PlayerInputs","path":"scripts/scr_PlayerInputs/scr_PlayerInputs.yy",},},
     {"id":{"name":"snd_bark","path":"sounds/snd_bark/snd_bark.yy",},},
+    {"id":{"name":"snd_camera_bad","path":"sounds/snd_camera_bad/snd_camera_bad.yy",},},
+    {"id":{"name":"snd_camera_good","path":"sounds/snd_camera_good/snd_camera_good.yy",},},
     {"id":{"name":"snd_jump","path":"sounds/snd_jump/snd_jump.yy",},},
     {"id":{"name":"snd_wind","path":"sounds/snd_wind/snd_wind.yy",},},
     {"id":{"name":"CameraPointer_spr","path":"sprites/CameraPointer_spr/CameraPointer_spr.yy",},},

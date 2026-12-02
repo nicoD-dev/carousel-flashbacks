@@ -41,8 +41,13 @@ y += vspd;
 
 // Score calculation when pressing photoKey
 // Calcula puntaje al presionar photoKey
-if photoKey
+if photoKey && CameraCooldown <= 0 && CamUseLeft > 0
 {
+	
+	// Sets the cooldown to be 1/2 second, based on the target FPS
+	// Pone el cooldown a 1/2 segundo, basandose en los FPS apuntados
+	CameraCooldown = game_get_speed(gamespeed_fps) * 0.5;
+	
 	// Sets a count of total objects on a picture and the points earned from that
 	// Crea una cuenta del total de objetos en la foto y los puntos que dan
 	var _count = 0;
@@ -63,9 +68,12 @@ if photoKey
 			if characterEnemy == true
 			{
 				_hasEnemy = true;
-			}
+			}	
 		}
 	}
+	
+	
+	
 	// If there's multiple objects on a photo, it sets a multiplier
 	// Si hay varios objetos en una foto, agrega un multiplicador
 	if _count > 1 && !_hasEnemy
@@ -74,6 +82,14 @@ if photoKey
 			_pointsEarned *= _multiplier;
 		
 	}
+	// Ternary operator checks if _hasEnemy is true, and gives a different camera sound pitch
+	if _hasEnemy ? audio_play_sound(snd_camera_bad, 5, false) : audio_play_sound(snd_camera_good, 5, false)
+	
 	// Adds the points | Agrega los puntos
 		points += round(_pointsEarned);
+		CamUseLeft--;
+}
+if (CameraCooldown > 0)
+{
+	CameraCooldown--;
 }
