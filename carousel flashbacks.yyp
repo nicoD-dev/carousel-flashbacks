@@ -29,7 +29,10 @@
   },
   "name":"carousel flashbacks",
   "resources":[
+    {"id":{"name":"obj_balloon_spawner","path":"objects/obj_balloon_spawner/obj_balloon_spawner.yy",},},
+    {"id":{"name":"obj_balloon","path":"objects/obj_balloon/obj_balloon.yy",},},
     {"id":{"name":"obj_child","path":"objects/obj_child/obj_child.yy",},},
+    {"id":{"name":"obj_cotton_candy","path":"objects/obj_cotton_candy/obj_cotton_candy.yy",},},
     {"id":{"name":"obj_dog_spawner","path":"objects/obj_dog_spawner/obj_dog_spawner.yy",},},
     {"id":{"name":"obj_dog","path":"objects/obj_dog/obj_dog.yy",},},
     {"id":{"name":"obj_newspaper_spawner","path":"objects/obj_newspaper_spawner/obj_newspaper_spawner.yy",},},
@@ -60,6 +63,7 @@
     {"id":{"name":"snd_wind","path":"sounds/snd_wind/snd_wind.yy",},},
     {"id":{"name":"CameraPointer_spr","path":"sprites/CameraPointer_spr/CameraPointer_spr.yy",},},
     {"id":{"name":"placeholder_spr","path":"sprites/placeholder_spr/placeholder_spr.yy",},},
+    {"id":{"name":"spr_balloon","path":"sprites/spr_balloon/spr_balloon.yy",},},
     {"id":{"name":"spr_carousel","path":"sprites/spr_carousel/spr_carousel.yy",},},
     {"id":{"name":"spr_child","path":"sprites/spr_child/spr_child.yy",},},
     {"id":{"name":"spr_dog_placeholder","path":"sprites/spr_dog_placeholder/spr_dog_placeholder.yy",},},

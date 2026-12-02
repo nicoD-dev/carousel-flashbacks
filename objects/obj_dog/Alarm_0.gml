@@ -5,5 +5,5 @@ dog_go_up = false;
 image_index = 1;
 
 // In 1.3 seconds, next action is executed | En 1.3 segundos ejecuta proxima accion
-alarm[1] = game_get_speed(gamespeed_fps) * 1.3;
+alarm[1] = game_get_speed(gamespeed_fps) * (abs(dog_jump_height) / 15);
 

@@ -11,6 +11,9 @@
     {"name":"sprites","order":2,"path":"folders/sprites.yy",},
   ],
   "ResourceOrderSettings":[
+    {"name":"obj_balloon_spawner","order":12,"path":"objects/obj_balloon_spawner/obj_balloon_spawner.yy",},
+    {"name":"obj_balloon","order":4,"path":"objects/obj_balloon/obj_balloon.yy",},
+    {"name":"obj_cotton_candy","order":11,"path":"objects/obj_cotton_candy/obj_cotton_candy.yy",},
     {"name":"obj_dog","order":2,"path":"objects/obj_dog/obj_dog.yy",},
     {"name":"obj_newspaper_spawner","order":2,"path":"objects/obj_newspaper_spawner/obj_newspaper_spawner.yy",},
     {"name":"obj_paragraph","order":1,"path":"objects/obj_paragraph/obj_paragraph.yy",},
@@ -35,6 +38,7 @@
     {"name":"snd_wind","order":2,"path":"sounds/snd_wind/snd_wind.yy",},
     {"name":"CameraPointer_spr","order":7,"path":"sprites/CameraPointer_spr/CameraPointer_spr.yy",},
     {"name":"placeholder_spr","order":1,"path":"sprites/placeholder_spr/placeholder_spr.yy",},
+    {"name":"spr_balloon","order":9,"path":"sprites/spr_balloon/spr_balloon.yy",},
     {"name":"spr_child","order":1,"path":"sprites/spr_child/spr_child.yy",},
     {"name":"spr_dog_placeholder","order":2,"path":"sprites/spr_dog_placeholder/spr_dog_placeholder.yy",},
     {"name":"spr_dog","order":6,"path":"sprites/spr_dog/spr_dog.yy",},
