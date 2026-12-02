@@ -88,6 +88,7 @@ if photoKey && CameraCooldown <= 0 && CamUseLeft > 0
 	// Adds the points | Agrega los puntos
 		points += round(_pointsEarned);
 		CamUseLeft--;
+		if points < 0 {points = 0}
 }
 if (CameraCooldown > 0)
 {
