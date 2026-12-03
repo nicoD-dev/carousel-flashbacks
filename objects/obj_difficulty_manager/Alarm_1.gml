@@ -1,0 +1,1 @@
+instance_create_layer(- 32, 64, "Instances_points", obj_pigeon_spawner)

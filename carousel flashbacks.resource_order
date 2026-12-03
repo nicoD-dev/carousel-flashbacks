@@ -1,6 +1,7 @@
 {
   "FolderOrderSettings":[
     {"name":"Enemies","order":9,"path":"folders/Enemies.yy",},
+    {"name":"Music","order":13,"path":"folders/Music.yy",},
     {"name":"Paths","order":3,"path":"folders/Paths.yy",},
     {"name":"Placeholders","order":6,"path":"folders/Placeholders.yy",},
     {"name":"Player","order":4,"path":"folders/Player.yy",},
@@ -11,15 +12,16 @@
     {"name":"Pigeon","order":8,"path":"folders/sprites/Pigeon.yy",},
   ],
   "ResourceOrderSettings":[
-    {"name":"Font1","order":11,"path":"fonts/Font1/Font1.yy",},
+    {"name":"Font1","order":10,"path":"fonts/Font1/Font1.yy",},
     {"name":"obj_balloon_spawner","order":4,"path":"objects/obj_balloon_spawner/obj_balloon_spawner.yy",},
     {"name":"obj_balloon","order":4,"path":"objects/obj_balloon/obj_balloon.yy",},
     {"name":"obj_butterfly_spawner","order":5,"path":"objects/obj_butterfly_spawner/obj_butterfly_spawner.yy",},
     {"name":"obj_butterfly","order":5,"path":"objects/obj_butterfly/obj_butterfly.yy",},
     {"name":"obj_cotton_candy","order":6,"path":"objects/obj_cotton_candy/obj_cotton_candy.yy",},
     {"name":"obj_cotton_spawner","order":6,"path":"objects/obj_cotton_spawner/obj_cotton_spawner.yy",},
-    {"name":"obj_difficulty_manager","order":7,"path":"objects/obj_difficulty_manager/obj_difficulty_manager.yy",},
+    {"name":"obj_difficulty_manager","order":11,"path":"objects/obj_difficulty_manager/obj_difficulty_manager.yy",},
     {"name":"obj_dog","order":2,"path":"objects/obj_dog/obj_dog.yy",},
+    {"name":"obj_music_manager","order":12,"path":"objects/obj_music_manager/obj_music_manager.yy",},
     {"name":"obj_newspaper_spawner","order":2,"path":"objects/obj_newspaper_spawner/obj_newspaper_spawner.yy",},
     {"name":"obj_paragraph","order":1,"path":"objects/obj_paragraph/obj_paragraph.yy",},
     {"name":"obj_patriota","order":3,"path":"objects/obj_patriota/obj_patriota.yy",},
@@ -40,6 +42,8 @@
     {"name":"snd_camera_bad","order":3,"path":"sounds/snd_camera_bad/snd_camera_bad.yy",},
     {"name":"snd_camera_good","order":4,"path":"sounds/snd_camera_good/snd_camera_good.yy",},
     {"name":"snd_jump","order":1,"path":"sounds/snd_jump/snd_jump.yy",},
+    {"name":"snd_multiplier_theme","order":1,"path":"sounds/snd_multiplier_theme/snd_multiplier_theme.yy",},
+    {"name":"snd_title_theme","order":14,"path":"sounds/snd_title_theme/snd_title_theme.yy",},
     {"name":"snd_wind","order":2,"path":"sounds/snd_wind/snd_wind.yy",},
     {"name":"CameraPointer_spr","order":7,"path":"sprites/CameraPointer_spr/CameraPointer_spr.yy",},
     {"name":"placeholder_spr","order":1,"path":"sprites/placeholder_spr/placeholder_spr.yy",},
@@ -54,6 +58,7 @@
     {"name":"spr_pigeon_fly","order":1,"path":"sprites/spr_pigeon_fly/spr_pigeon_fly.yy",},
     {"name":"spr_pigeon_stepback","order":2,"path":"sprites/spr_pigeon_stepback/spr_pigeon_stepback.yy",},
     {"name":"spr_placeholder_points","order":2,"path":"sprites/spr_placeholder_points/spr_placeholder_points.yy",},
+    {"name":"spr_sound","order":3,"path":"sprites/spr_sound/spr_sound.yy",},
     {"name":"spr_wind_leaves","order":4,"path":"sprites/spr_wind_leaves/spr_wind_leaves.yy",},
   ],
 }

@@ -1,0 +1,2 @@
+if butterflycreated == false && obj_PlayerPointer.points >= 350 && obj_PlayerPointer.CamUseLeft <= 15
+{instance_create_layer(room_width - 400, 768, "Instances_points", obj_butterfly_spawner); butterflycreated= true}
