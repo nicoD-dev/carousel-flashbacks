@@ -12,5 +12,5 @@ image_yscale = 1;
 hspeed = -3
 
 
-wind_sound = audio_play_sound(snd_wind, 9, true)
+wind_sound = audio_play_sound(snd_wind, 9, true, 0.7, 0, random_range(1, 1.7))
 alarm[0] = game_get_speed(gamespeed_fps) * 0.4;

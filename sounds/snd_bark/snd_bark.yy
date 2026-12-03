@@ -22,5 +22,5 @@
   "resourceVersion":"2.0",
   "sampleRate":48000,
   "soundFile":"snd_bark.wav",
-  "volume":0.67,
+  "volume":1.0,
 }

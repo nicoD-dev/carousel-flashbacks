@@ -2,7 +2,7 @@
 // Crea un objeto nuevo cada vez que inicia la alarma
 instance_create_layer(
 	x - 5, y,
-	"Instances_player",
+	"Instances_points",
 	obj_newspaper
 	);
 // Restarts alarm | Reinicia alarma

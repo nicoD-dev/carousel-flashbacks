@@ -10,8 +10,8 @@
   "name":"obj_balloon_spawner",
   "overriddenProperties":[],
   "parent":{
-    "name":"carousel flashbacks",
-    "path":"carousel flashbacks.yyp",
+    "name":"Spawners",
+    "path":"folders/Spawners.yy",
   },
   "parentObjectId":{
     "name":"obj_points_creator_parent",

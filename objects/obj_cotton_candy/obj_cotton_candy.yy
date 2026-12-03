@@ -3,15 +3,20 @@
   "%Name":"obj_cotton_candy",
   "eventList":[
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":2,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
   "name":"obj_cotton_candy",
   "overriddenProperties":[],
   "parent":{
-    "name":"carousel flashbacks",
-    "path":"carousel flashbacks.yyp",
+    "name":"Points objects",
+    "path":"folders/Points objects.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"obj_points_parent",
+    "path":"objects/obj_points_parent/obj_points_parent.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,
@@ -29,7 +34,13 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
-  "spriteMaskId":null,
+  "spriteId":{
+    "name":"spr_cotton_candy",
+    "path":"sprites/spr_cotton_candy/spr_cotton_candy.yy",
+  },
+  "spriteMaskId":{
+    "name":"spr_cotton_candy",
+    "path":"sprites/spr_cotton_candy/spr_cotton_candy.yy",
+  },
   "visible":true,
 }

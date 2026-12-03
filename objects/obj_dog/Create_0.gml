@@ -22,5 +22,6 @@ dog_jumping = false;
 alarm[0] = game_get_speed(gamespeed_fps) * 0.5;
 
 bark_count = 0;
+
 alarm[2] = game_get_speed(gamespeed_fps) * 0.5;
 

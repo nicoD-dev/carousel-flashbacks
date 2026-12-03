@@ -1,7 +1,7 @@
 
 instance_create_layer(
 	x, y,
-	"Instances_player",
+	"Instances_points",
 	obj_dog);
 	
 alarm[0] = game_get_speed(gamespeed_fps) * random_range(3, 12);
