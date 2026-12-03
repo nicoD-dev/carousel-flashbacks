@@ -2,7 +2,6 @@
   "FolderOrderSettings":[
     {"name":"Background","order":12,"path":"folders/Background.yy",},
     {"name":"Enemies","order":9,"path":"folders/Enemies.yy",},
-    {"name":"Title screen","order":14,"path":"folders/Title screen.yy",},
     {"name":"Music","order":11,"path":"folders/Music.yy",},
     {"name":"Paths","order":3,"path":"folders/Paths.yy",},
     {"name":"Placeholders","order":6,"path":"folders/Placeholders.yy",},
@@ -12,6 +11,7 @@
     {"name":"Spawners","order":8,"path":"folders/Spawners.yy",},
     {"name":"sprites","order":2,"path":"folders/sprites.yy",},
     {"name":"Pigeon","order":7,"path":"folders/sprites/Pigeon.yy",},
+    {"name":"Title screen","order":14,"path":"folders/Title screen.yy",},
   ],
   "ResourceOrderSettings":[
     {"name":"Font1","order":10,"path":"fonts/Font1/Font1.yy",},

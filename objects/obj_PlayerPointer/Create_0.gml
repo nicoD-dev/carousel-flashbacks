@@ -12,7 +12,7 @@ CameraCooldown = 0;
 
 // Maximum and remaining uses of the camera | Usos maximos y restantes de la camara
 CamMaxUse = 50;
-CamUseLeft = 1;
+CamUseLeft = 50;
 
 //speed, horizontal speed and vertical speed
 spd = 5;
