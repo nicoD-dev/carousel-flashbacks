@@ -1,0 +1,1 @@
+obj_title_screen_manager.selected = button_id;
