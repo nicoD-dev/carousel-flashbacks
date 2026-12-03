@@ -1,7 +1,7 @@
 // Creates a new cotton candy
 // Crea un objeto algodon de azucar
 
-if random_range(1, 60) == 1 && obj_PlayerPointer.points >= 230
+if irandom_range(1, 60) == 1 && obj_PlayerPointer.points >= 200
 {
 instance_create_layer(
 	x + 0, y + 0,

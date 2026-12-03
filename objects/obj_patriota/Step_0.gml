@@ -1,0 +1,1 @@
+if x <= -80 {x = room_width + 80}

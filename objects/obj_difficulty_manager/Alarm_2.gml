@@ -1,0 +1,1 @@
+instance_create_layer(300, 736, "Instances_points", obj_dog_spawner);
