@@ -12,7 +12,7 @@ CameraCooldown = 0;
 
 // Maximum and remaining uses of the camera | Usos maximos y restantes de la camara
 CamMaxUse = 50;
-CamUseLeft = 50;
+CamUseLeft = 1;
 
 //speed, horizontal speed and vertical speed
 spd = 5;
@@ -27,6 +27,7 @@ image_yscale = 2;
 // Score
 points = 0;
 x2multTimer = 0;
+global.final_score = 0;
 
 
 // Calls the list of spawner children once when starting the game

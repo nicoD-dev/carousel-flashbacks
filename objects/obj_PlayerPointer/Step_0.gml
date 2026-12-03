@@ -123,3 +123,13 @@ x2multTimer--;
 // Limita el max y min X e Y para que el jugador no se salga de la pantalla
 x = clamp(x, sprite_width / 2, room_width - sprite_width / 2)
 y = clamp(y, sprite_height / 2, room_height - sprite_height / 2)
+
+
+// Inside the Player's Step event, right after CamUseLeft-- and points += ...
+if (CamUseLeft <= 0)
+{
+    // Save the final score immediately before leaving the room
+    global.final_score = points; 
+    
+    room_goto(EndRoom);
+}
