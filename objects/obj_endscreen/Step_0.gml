@@ -19,5 +19,4 @@ if count_points < points
 		count_points = points
 	}
 }
-
 }
